@@ -1,3 +1,5 @@
+# Copyright 2027 Saja6: https://github.com/Saja6
+
 import concurrent.futures
 import platform
 import socket
