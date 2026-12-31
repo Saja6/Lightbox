@@ -1,0 +1,43 @@
+Copyright 2027 Saja6: https://github.com/Saja6
+
+Piepackage: CLI APT management suite for dummies
+
+DESCRIPTION
+Piepackage is a group of 4 scripts that
+aim to optimize the APT package management
+experience for non-technical users.
+
+GENERAL USE
+Piepackage contains 4 different scripts for simplified package management:
+
+- (1) apt-update+upgrade.py: APT repository updater and system upgrader
+- (2) fastfetch.py: System information utility
+- (3) install.py: Application installer
+- (4) uninstall.py: Application uninstaller
+
+(1) Updates the APT repositories and checks for a full system upgrade. 
+If an upgrade is available, you will be prompted to answer yes or no
+to it. Answering yes will apply the upgrade, whereas answering no will
+do nothing.
+
+(2) Runs the fastfetch command with a one-click operation to fetch 
+system information pertaining to operating system, CPU, RAM, kernel version,
+and other specifications.
+
+(3) Launches an application installer where you may enter the names of 
+applications for installation or searching.
+
+(4) Launches an application uninstaller where you may enter the names of 
+applications for removal.
+
+Piepackage works best when integrated into a desktop environment through
+custom application icons, GUIs, or desktop launchers where one-click
+operations are as common as possible without the need for extra 
+command line use. Each script will run from any of the aforementioned
+methods if they are set up correctly with the right working paths
+and commands.
+
+SUPPORT
+If you encounter any issues or bugs when using Piepackage, or have any questions regarding 
+general use of it, please email the creator at: stephjay442@gmail.com. 
+Your request will be answered as soon as possible in 1 - 2 days.
