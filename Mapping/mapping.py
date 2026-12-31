@@ -1,3 +1,4 @@
+# Copyright 2027 Saja6: https://github.com/Saja6
 import json
 import os
 import subprocess
