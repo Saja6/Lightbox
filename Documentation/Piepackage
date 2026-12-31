@@ -8,7 +8,10 @@ aim to optimize the APT package management
 experience for non-technical users.
 
 GENERAL USE
-Piepackage contains 4 different scripts for simplified package management:
+Piepackage contains 4 different scripts for simplified package management.
+These scripts are associated with the Complete Raspberry Pi Desktop project and
+are therefore located under the "UltimateRaspberryPiDesktop" directory on this
+GitHub portal:
 
 - (1) apt-update+upgrade.py: APT repository updater and system upgrader
 - (2) fastfetch.py: System information utility
